@@ -1,0 +1,299 @@
+{
+  "name": "writing-pipeline",
+  "version": "1.0.0",
+  "description": "4-stage Writing, Brand Voice & Copywriting AI skill pipeline built from Charlie Hills' Claude Skills Book (Book 08) plus vetted social-writing additions (IG/LinkedIn humanizers, StoryBrand, Humanizer).",
+  "source_catalogue": "charlie-hills-skills-book-repos-v1.xlsx (Book 08: Writing)",
+  "audited_at": "2026-12-31",
+  "security_policy": {
+    "default_fetch_mode": "markdown_only",
+    "never_auto_execute_remote_scripts": true,
+    "tiers": {
+      "A": "Pure markdown skills (0 scripts in repo) — safe for direct SKILL.md fetch after static scan.",
+      "B": "Low-script / official org repos (<=25 scripts) — fetch SKILL.md only; audit scripts before running.",
+      "C": "Large multi-script ecosystems (>25 scripts) — fetch specific SKILL.md files only; run SkillSpector before installing full plugin."
+    }
+  },
+  "stages": [
+    {
+      "id": "01_brand_voice_structure",
+      "order": 1,
+      "title": "Brand Voice, Narrative Shape & Messaging Rules",
+      "goal": "Lock brand voice guardrails, StoryBrand narrative clarity, and piece-level beat structure before drafting any copy.",
+      "exit_gate": [
+        "Brand voice profile applied (tone, cadence, banned AI cliches, vocabulary)",
+        "Core message distilled into StoryBrand / Made-to-Stick angle",
+        "Outline & narrative beats locked before full prose drafting"
+      ],
+      "skills": [
+        {
+          "repo": "mattpocock/skills",
+          "source": "saved",
+          "stars": 363561,
+          "license": "MIT",
+          "tier": "B",
+          "role": "Writing beats, narrative shape & fragment capture",
+          "skill_paths": [
+            "skills/in-progress/writing-beats/SKILL.md",
+            "skills/in-progress/writing-shape/SKILL.md",
+            "skills/in-progress/writing-fragments/SKILL.md"
+          ]
+        },
+        {
+          "repo": "wondelai/skills",
+          "source": "saved",
+          "stars": 4938,
+          "license": "MIT",
+          "tier": "B",
+          "role": "StoryBrand messaging & Made to Stick memorability frameworks",
+          "skill_paths": [
+            "plugins/marketing-cro/skills/storybrand-messaging/SKILL.md",
+            "made-to-stick/SKILL.md"
+          ]
+        },
+        {
+          "repo": "anthropics/knowledge-work-plugins",
+          "source": "workbook_addition",
+          "stars": 38823,
+          "license": "Apache-2.0",
+          "tier": "C",
+          "role": "Brand voice enforcement & concise UX copy",
+          "skill_paths": [
+            "partner-built/brand-voice/skills/brand-voice-enforcement/SKILL.md",
+            "design/skills/ux-copy/SKILL.md"
+          ]
+        },
+        {
+          "repo": "affaan-m/ECC",
+          "source": "saved",
+          "stars": 332695,
+          "license": "MIT",
+          "tier": "C",
+          "role": "Brand voice codification & editorial standards",
+          "skill_paths": [
+            ".agents/skills/brand-voice/SKILL.md"
+          ]
+        },
+        {
+          "repo": "luongnv89/claude-howto",
+          "source": "workbook_addition",
+          "stars": 48203,
+          "license": "MIT",
+          "tier": "C",
+          "role": "Structured brand voice templates",
+          "skill_paths": [
+            "03-skills/brand-voice/SKILL.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02_hooks_social_conversion_copy",
+      "order": 2,
+      "title": "Hooks, Social Posts, Captions & Conversion Copy",
+      "goal": "Draft scroll-stopping hooks, LinkedIn/Instagram posts, short-form scripts, comment replies, and high-converting sales/landing copy.",
+      "exit_gate": [
+        "3+ hook variants written and scored per post/script",
+        "Platform-native formatting applied (line breaks, scanability, single clear CTA)",
+        "Conversion copy grounded in concrete proof rather than hype"
+      ],
+      "skills": [
+        {
+          "repo": "Ootto-AI/claude-content-skills",
+          "source": "saved",
+          "stars": 797,
+          "license": "MIT",
+          "tier": "B",
+          "role": "A/B hook testing, social captions/hashtags & comment responses",
+          "skill_paths": [
+            "skills/ab-hook-tester/SKILL.md",
+            "skills/caption-and-hashtags/SKILL.md",
+            "skills/comment-responder/SKILL.md"
+          ]
+        },
+        {
+          "repo": "Jakeschincariol/linkedin-agent-skill",
+          "source": "outside_addition",
+          "stars": 5131,
+          "license": "MIT",
+          "tier": "B",
+          "role": "LinkedIn posts & high-signal engagement comments",
+          "skill_paths": [
+            "skills/li-post/SKILL.md",
+            "skills/li-comment/SKILL.md"
+          ]
+        },
+        {
+          "repo": "Jakeschincariol/instagram-agent-skill",
+          "source": "outside_addition",
+          "stars": 15012,
+          "license": "MIT",
+          "tier": "B",
+          "role": "Instagram captions & Story sequences",
+          "skill_paths": [
+            "skills/ig-caption/SKILL.md",
+            "skills/ig-story/SKILL.md"
+          ]
+        },
+        {
+          "repo": "coreyhaines31/marketingskills",
+          "source": "saved",
+          "stars": 70392,
+          "license": "MIT",
+          "tier": "C",
+          "role": "Direct-response copywriting & conversion copy editing",
+          "skill_paths": [
+            "skills/copywriting/SKILL.md",
+            "skills/copy-editing/SKILL.md"
+          ]
+        },
+        {
+          "repo": "Leonxlnx/taste-skill",
+          "source": "saved",
+          "stars": 135915,
+          "license": "MIT",
+          "tier": "C",
+          "role": "High-taste, non-generic brand copywriting",
+          "skill_paths": [
+            "skills/taste-copywriting/SKILL.md"
+          ]
+        },
+        {
+          "repo": "genspark-ai/genoffice",
+          "source": "workbook_addition",
+          "stars": 16370,
+          "license": "Apache-2.0",
+          "tier": "C",
+          "role": "Brand copy & campaign messaging drafts",
+          "skill_paths": [
+            "skills/recommended/brand-copy/SKILL.md"
+          ]
+        },
+        {
+          "repo": "nexu-io/openmotion",
+          "source": "saved",
+          "stars": 21872,
+          "license": "Apache-2.0",
+          "tier": "C",
+          "role": "Visual & landing-page copywriting",
+          "skill_paths": [
+            "library/design/skills/copywriting/SKILL.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03_longform_newsletters_blogs",
+      "order": 3,
+      "title": "Long-Form Articles, Newsletters & Comms Formatting",
+      "goal": "Produce authoritative blog posts, recurring newsletters, internal/executive comms, and clean publication-ready Markdown.",
+      "exit_gate": [
+        "Clear H2/H3 hierarchy, scannable takeaways, and zero filler intros",
+        "Sources, stats, and examples verified inline",
+        "Publication-ready Markdown formatted for target CMS/newsletter"
+      ],
+      "skills": [
+        {
+          "repo": "bytedance/deer-flow",
+          "source": "workbook_addition",
+          "stars": 88246,
+          "license": "MIT",
+          "tier": "C",
+          "role": "Structured recurring newsletter generation",
+          "skill_paths": [
+            "skills/public/newsletter-generation/SKILL.md"
+          ]
+        },
+        {
+          "repo": "luongnv89/claude-howto",
+          "source": "workbook_addition",
+          "stars": 48203,
+          "license": "MIT",
+          "tier": "C",
+          "role": "Structured long-form blog drafting",
+          "skill_paths": [
+            "03-skills/blog-draft/SKILL.md"
+          ]
+        },
+        {
+          "repo": "affaan-m/ECC",
+          "source": "saved",
+          "stars": 332695,
+          "license": "MIT",
+          "tier": "C",
+          "role": "In-depth editorial article writing",
+          "skill_paths": [
+            ".agents/skills/article-writing/SKILL.md"
+          ]
+        },
+        {
+          "repo": "anthropics/skills",
+          "source": "saved",
+          "stars": 214043,
+          "license": "NONE",
+          "tier": "C",
+          "role": "Executive & internal communications",
+          "skill_paths": [
+            "skills/internal-comms/SKILL.md"
+          ]
+        },
+        {
+          "repo": "JimLiu/baoyu-skills",
+          "source": "saved",
+          "stars": 28880,
+          "license": "MIT",
+          "tier": "C",
+          "role": "Clean Markdown formatting for publishing",
+          "skill_paths": [
+            "skills/baoyu-format-markdown/SKILL.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04_humanize_edit_qa",
+      "order": 4,
+      "title": "Anti-AI-Slop Humanization & Final Editorial Polish",
+      "goal": "Strip robotic LLM phrasing, tighten rhythm, enforce platform-native human tone (LinkedIn/IG/web), and sign off for publishing.",
+      "exit_gate": [
+        "Humanizer pass completed (zero 'delve', 'tapestry', 'game-changer', or formulaic triads)",
+        "Read-aloud rhythm check passed (varied sentence length, active voice)",
+        "Brand voice enforcement check passed with zero off-brand phrasing"
+      ],
+      "skills": [
+        {
+          "repo": "blader/humanizer",
+          "source": "saved",
+          "stars": 86300,
+          "license": "MIT",
+          "tier": "A",
+          "role": "Industry-standard anti-AI-slop prose humanizer (0 scripts)",
+          "skill_paths": [
+            "skills/humanizer/SKILL.md"
+          ]
+        },
+        {
+          "repo": "Jakeschincariol/linkedin-agent-skill",
+          "source": "outside_addition",
+          "stars": 5131,
+          "license": "MIT",
+          "tier": "B",
+          "role": "LinkedIn-specific humanization pass (`li-human`)",
+          "skill_paths": [
+            "skills/li-human/SKILL.md"
+          ]
+        },
+        {
+          "repo": "Jakeschincariol/instagram-agent-skill",
+          "source": "outside_addition",
+          "stars": 15012,
+          "license": "MIT",
+          "tier": "B",
+          "role": "Instagram-specific humanization pass (`ig-human`)",
+          "skill_paths": [
+            "skills/ig-human/SKILL.md"
+          ]
+        }
+      ]
+    }
+  ]
+}
