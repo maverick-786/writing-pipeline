@@ -36,7 +36,7 @@ SECURITY_PATTERNS: list[tuple[str, str, re.Pattern[str]]] = [
         "HIGH",
         "Potential secret/token exfiltration command",
         re.compile(
-            r"\b(cat|printenv|env)\b[^\n]*(\.env|id_rsa|GH_TOKEN|OPENAI_API_KEY|ANTHROPIC_API_KEY|FIREBASE_TOKEN)",
+            r"(?:\b(?:cat|printenv)\b[^\n]*(?:\.env|id_rsa|GH_TOKEN|OPENAI_API_KEY|ANTHROPIC_API_KEY|FIREBASE_TOKEN)|\benv\b\s*\|)",
             re.IGNORECASE,
         ),
     ),
@@ -44,6 +44,11 @@ SECURITY_PATTERNS: list[tuple[str, str, re.Pattern[str]]] = [
         "MEDIUM",
         "Hidden Unicode bidi or zero-width characters (prompt injection risk)",
         re.compile(r"[\u200b-\u200f\u202a-\u202e\u2060-\u206f]"),
+    ),
+    (
+        "HIGH",
+        "Prompt-injection override phrase detected",
+        re.compile(r"(ignore\s+(all\s+)?previous\s+instructions|disregard\s+(all\s+)?prior\s+instructions)", re.IGNORECASE),
     ),
 ]
 

@@ -1,0 +1,152 @@
+{
+  "pipeline": "writing-pipeline",
+  "locked_at": "2026-12-31",
+  "file_count": 29,
+  "files": [
+    {
+      "path": "01_brand_voice_structure/affaan-m__ECC/.agents/skills/brand-voice/SKILL.md",
+      "sha256": "63bb7231f1ec358dcd6b4d9c8bceb212d3c2475be2dd2b8336e3c265bc6d5c03",
+      "bytes": 3637
+    },
+    {
+      "path": "01_brand_voice_structure/anthropics__knowledge-work-plugins/design/skills/ux-copy/SKILL.md",
+      "sha256": "d46a00a62ec637e9ca9d5f7823ea3e0a4ec26dffc53bb5035f59b48ebfcdcde7",
+      "bytes": 3436
+    },
+    {
+      "path": "01_brand_voice_structure/anthropics__knowledge-work-plugins/partner-built/brand-voice/skills/brand-voice-enforcement/SKILL.md",
+      "sha256": "3da527576a05b77669c0e3826ca909176df22358e262a69a5e4d470e770ab97a",
+      "bytes": 5452
+    },
+    {
+      "path": "01_brand_voice_structure/luongnv89__claude-howto/03-skills/brand-voice/SKILL.md",
+      "sha256": "322d026bb2294ba41be30c08f2665d6b3a60aeb5f9c86f089be87a3c9731ca6b",
+      "bytes": 2539
+    },
+    {
+      "path": "01_brand_voice_structure/mattpocock__skills/skills/in-progress/writing-beats/SKILL.md",
+      "sha256": "a96abafa2372eede8267d770138b322d6125da8adaa7ccf0a5e08e4ee13ee71e",
+      "bytes": 4855
+    },
+    {
+      "path": "01_brand_voice_structure/mattpocock__skills/skills/in-progress/writing-fragments/SKILL.md",
+      "sha256": "298b0edd23df229183630de592ed8aa4289233560f2040691f6eb77caeaad4ea",
+      "bytes": 3558
+    },
+    {
+      "path": "01_brand_voice_structure/mattpocock__skills/skills/in-progress/writing-shape/SKILL.md",
+      "sha256": "f5e6c57bdd85178ace4a260c92f46da6b64ddee18215b461d875739c68976f72",
+      "bytes": 5922
+    },
+    {
+      "path": "01_brand_voice_structure/wondelai__skills/made-to-stick/SKILL.md",
+      "sha256": "2b45603a4cc568f7a5c0772712bb6ac2203e5b25c9573c4032a1acc454aa9a2a",
+      "bytes": 22098
+    },
+    {
+      "path": "01_brand_voice_structure/wondelai__skills/plugins/marketing-cro/skills/storybrand-messaging/SKILL.md",
+      "sha256": "5bbc77ae06938f74f3ca75cc161cd36b87d4bd1bc4efcf8869e48d39ca98fe58",
+      "bytes": 18774
+    },
+    {
+      "path": "02_hooks_social_conversion_copy/Jakeschincariol__instagram-agent-skill/skills/ig-caption/SKILL.md",
+      "sha256": "44bd93bfbceabebd0eac6742aecd948be4c3aa97c57f830845e1b9b6450b55b6",
+      "bytes": 4628
+    },
+    {
+      "path": "02_hooks_social_conversion_copy/Jakeschincariol__instagram-agent-skill/skills/ig-story/SKILL.md",
+      "sha256": "91ab3d60fa7ca87034767d147c31fa3f3db9dca11d6d83296aaede934a885637",
+      "bytes": 4369
+    },
+    {
+      "path": "02_hooks_social_conversion_copy/Jakeschincariol__linkedin-agent-skill/skills/li-comment/SKILL.md",
+      "sha256": "05bfb1fb28976d6ee5d50b31ec7c8d7fc13fba9db71257dc1dad2a0ffd21e071",
+      "bytes": 4160
+    },
+    {
+      "path": "02_hooks_social_conversion_copy/Jakeschincariol__linkedin-agent-skill/skills/li-post/SKILL.md",
+      "sha256": "acfc8eadc47fee812f2dbaf8c97a93c313661d46963291bcbf8f154b065abee0",
+      "bytes": 4336
+    },
+    {
+      "path": "02_hooks_social_conversion_copy/Leonxlnx__taste-skill/skills/taste-copywriting/SKILL.md",
+      "sha256": "2066e934cad8567d3350055a645802d09f76a4312b77f13d16d21547e8869fbe",
+      "bytes": 2332
+    },
+    {
+      "path": "02_hooks_social_conversion_copy/Ootto-AI__claude-content-skills/skills/ab-hook-tester/SKILL.md",
+      "sha256": "1dcfec629e7dc2365e8ebd28b6b917f7358420307f0c093377989519dd65139f",
+      "bytes": 1950
+    },
+    {
+      "path": "02_hooks_social_conversion_copy/Ootto-AI__claude-content-skills/skills/caption-and-hashtags/SKILL.md",
+      "sha256": "b0ecf046a871cce883ab6543367ec6fa6f92914cfcd88083180fc8d416106915",
+      "bytes": 2045
+    },
+    {
+      "path": "02_hooks_social_conversion_copy/Ootto-AI__claude-content-skills/skills/comment-responder/SKILL.md",
+      "sha256": "55cdaa189a229ff8216972b63c4ff7e05e78820f1035a557366db3d8db49e8da",
+      "bytes": 2901
+    },
+    {
+      "path": "02_hooks_social_conversion_copy/coreyhaines31__marketingskills/skills/copy-editing/SKILL.md",
+      "sha256": "253b06371fc4d910c9aded8cece9289543cb1819840a346fb4a7ac56f6b814ee",
+      "bytes": 18617
+    },
+    {
+      "path": "02_hooks_social_conversion_copy/coreyhaines31__marketingskills/skills/copywriting/SKILL.md",
+      "sha256": "209ca5af0bd4ee9564167ceb2d7e30f7a04da9da5a95c6f533a664469475a3c1",
+      "bytes": 18615
+    },
+    {
+      "path": "02_hooks_social_conversion_copy/genspark-ai__genoffice/skills/recommended/brand-copy/SKILL.md",
+      "sha256": "9f1b735853382b85a0e983dd6495148f04b3eae0d99d1e257001228118c2bb3e",
+      "bytes": 3420
+    },
+    {
+      "path": "02_hooks_social_conversion_copy/nexu-io__openmotion/library/design/skills/copywriting/SKILL.md",
+      "sha256": "2fbf0fbffb1b8dbcb016d341775193e9cee7656b47be9870c11bf1942e91a8d1",
+      "bytes": 1192
+    },
+    {
+      "path": "03_longform_newsletters_blogs/JimLiu__baoyu-skills/skills/baoyu-format-markdown/SKILL.md",
+      "sha256": "bb16cc7eee1ff3f70d825bc7b720e6ad99818fb5557413539ec42af0f2354350",
+      "bytes": 10325
+    },
+    {
+      "path": "03_longform_newsletters_blogs/affaan-m__ECC/.agents/skills/article-writing/SKILL.md",
+      "sha256": "6305169f1aaf57e293284aa21bf646d995079ae2921499f7800c7db42d57091f",
+      "bytes": 2915
+    },
+    {
+      "path": "03_longform_newsletters_blogs/anthropics__skills/skills/internal-comms/SKILL.md",
+      "sha256": "067b7587a344a928fc6534ef66b1bcd591fc7c26d207ea7ca3334aeb678d6475",
+      "bytes": 1511
+    },
+    {
+      "path": "03_longform_newsletters_blogs/bytedance__deer-flow/skills/public/newsletter-generation/SKILL.md",
+      "sha256": "cc66adb99053a781d6b5ce65f5e698c62384b8793421d15067d880e7b32538dc",
+      "bytes": 12859
+    },
+    {
+      "path": "03_longform_newsletters_blogs/luongnv89__claude-howto/03-skills/blog-draft/SKILL.md",
+      "sha256": "c47db29c3e260ca9a146d811f61b29138c2ac4e4690d11e0533de9c099456033",
+      "bytes": 8542
+    },
+    {
+      "path": "04_humanize_edit_qa/Jakeschincariol__instagram-agent-skill/skills/ig-human/SKILL.md",
+      "sha256": "bd66947ff98edc0ad73bb30f614b3a0060d89b864656bf1401bd472694483b93",
+      "bytes": 5242
+    },
+    {
+      "path": "04_humanize_edit_qa/Jakeschincariol__linkedin-agent-skill/skills/li-human/SKILL.md",
+      "sha256": "2ebda9ff1b63f0d567cd8e30b6fc1465e05c46e166809ea0569cba3591d73d90",
+      "bytes": 4522
+    },
+    {
+      "path": "04_humanize_edit_qa/blader__humanizer/skills/humanizer/SKILL.md",
+      "sha256": "9810c9786a8f326ea6808ff0340b5df9136aa4e22743483ee15291aed8cafbe6",
+      "bytes": 21724
+    }
+  ]
+}
